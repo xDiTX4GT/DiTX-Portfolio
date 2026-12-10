@@ -1,7 +1,7 @@
 export default function Test () {
   return (
     <iframe
-      src="/index.html"
+      src="/helloworld.html"
       title="TEST"
       style={{
         width: "100%",
